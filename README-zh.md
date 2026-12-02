@@ -145,6 +145,8 @@ workflow-orchestrator（读取 interaction_mode + rigor_profile）
 
 本仓库现已同时打包为 **Claude Code** 与 **Codex/ChatGPT** 原生插件。一个安装脚本即可注册本仓库的 marketplace，并为其中一个或两个平台安装插件。
 
+> 💡 **赞助商接入提示**：用 Claude Code / Codex 跑建模流程，想一个 Key 换着用 Claude、GPT、Gemini、DeepSeek？可以通过 [Infistar 无限星河AI](https://www.infistar.cc/register?aff=MATHMODELINGSKIL&ref_source=link) 接入，低至官方 0.1 折，MathModeling-skills 用户通过这个链接注册直接送 ¥5。
+
 ### 一键安装原生插件（推荐）
 
 ```bash

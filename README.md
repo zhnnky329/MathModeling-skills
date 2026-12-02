@@ -147,6 +147,8 @@ The writer drafts the paper from the package and the frozen snapshot. Three inde
 
 This repository is packaged as a native plugin for both **Claude Code** and **Codex/ChatGPT**. One installer registers the repository's marketplace and installs the plugin for either or both hosts.
 
+> 💡 **Sponsor access tip**: Running this workflow on Claude Code / Codex? One key for Claude, GPT, Gemini, Grok & DeepSeek via [Infistar (无限星河AI)](https://www.infistar.cc/register?aff=MATHMODELINGSKIL&ref_source=link), up to 99% off official prices (低至官方 0.1 折). Sign up through this link for ¥5 free / 通过专属链接注册送 ¥5。
+
 ### One-command native plugin install (recommended)
 
 ```bash
